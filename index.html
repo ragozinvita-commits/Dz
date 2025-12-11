@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Резюме</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #b0b0b0; 
+            color: #333;
+        }
+
+        header {
+            background-color: #d2b48c; 
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #87a8c1; 
+            padding: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 15px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #f3cfe1;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #b85f8d;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .active {
+            display: block;
+        }
+    </style>
+
+    <script>
+        function showSection(id) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>Моё резюме</h1>
+</header>
+
+<nav>
+    <a href="#" onclick="showSection('about')">О себе</a>
+    <a href="#" onclick="showSection('education')">Образование</a>
+    <a href="#" onclick="showSection('work')">Опыт работы</a>
+    <a href="#" onclick="showSection('contacts')">Контакты</a>
+</nav>
+
+<div class="content">
+
+    <!-- О себе -->
+    <div id="about" class="section active">
+        <h2>О себе</h2>
+        <p>
+            Меня зовут Рагожин Виктор Витальевич, мне 25 лет. Я энергичный и целеустремлённый специалист, 
+            который стремится развиваться в сфере экономики и финансов. Ответственный, внимательный 
+            к деталям и всегда нацеленный на результат. Легко обучаюсь, умею работать в коллективе 
+            и не боюсь новых задач. 
+        </p>
+    </div>
+
+    <!-- Образование -->
+    <div id="education" class="section">
+        <h2>Образование</h2>
+        <ul>
+            <li><strong>ИРНИТУ (Иркутский национальный исследовательский технический университет)</strong> — 
+                Бакалавриат, специальность «Экономист» (2024–2027).
+            </li>
+        </ul>
+    </div>
+
+    <!-- Работа -->
+    <div id="work" class="section">
+        <h2>Опыт работы</h2>
+        <ul>
+            <li><strong>ООО «ФинСфера»</strong> — помощник бухгалтера (2023–2025)</li>
+            <li><strong>ООО «Альфа-Аудит»</strong> — помощник бухгалтера (2025–2027)</li>
+        </ul>
+    </div>
+
+    <!-- Контакты -->
+    <div id="contacts" class="section">
+        <h2>Контакты</h2>
+        <p><strong>Email:</strong> ragozhin.viktor25@mail.ru</p>
+        <p><strong>Телефон:</strong> +7 (901) 482-37-66</p>
+    </div>
+
+</div>
+
+</body>
+</html>
